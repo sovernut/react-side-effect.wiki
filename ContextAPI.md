@@ -1,5 +1,3 @@
-ContextAPI
----
 we use Context when we want to pass data to whole app (different parent, level)
 in this example we will use it to pass `isLoggedIn` to Navigation bar to determine whether User has been logged in.
 
@@ -111,7 +109,7 @@ const Navigation = (props) => {
 export default Navigation;
 
 ```
-more example on passing onLogout in Context [link](https://github.com/sovernut/react-side-effect/commit/495d4da15e115348f2b6671d1f0a3b0d5c4731ea)
+more example on passing onLogout function in Context [link](https://github.com/sovernut/react-side-effect/commit/495d4da15e115348f2b6671d1f0a3b0d5c4731ea)
 
 ### Custom Component for Context Provider
 now we are creating custom component for context provider and cover the app with that context 
@@ -176,4 +174,4 @@ const { isValid: emailIsValid } = emailState;
 ```
 
 ### Note about Context
-- its not suitable for frequency change data
+- it's not suitable for frequency changed state
