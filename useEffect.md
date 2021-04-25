@@ -69,6 +69,6 @@ it will be CLEAN UP function that run
 - after component unmount (or leaves component)
 here use to clearTimeout to prevent redundance call of `setFormIsValid`
 
-### Note about useEffect
-- in React function
+### Note about where to use `useEffect`
+- in `React` function
 - top level (in if also not allowed !)
