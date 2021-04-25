@@ -71,4 +71,4 @@ here use to clearTimeout to prevent redundance call of `setFormIsValid`
 
 ### Note about where to use `useEffect`
 - in `React` function
-- top level (in if also not allowed !)
+- top level (in if condition is also not allowed.)
