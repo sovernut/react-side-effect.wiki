@@ -1,4 +1,4 @@
-using Reducer when there are two state value that relate to each other (or complex state happens !)
+using Reducer when there are two state value that relate to each other (or you have the complex state!)
 in this example we use it with `email` and `password` that has state value and isValid
 following code will provide only Email section (can view full source code in [git](https://github.com/sovernut/react-side-effect))
 ```javascript
