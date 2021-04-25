@@ -41,6 +41,7 @@ const emailChangeHandler = (event) => {
 useReduce also return 2 variables as same as `useState`
   - State
   - dispatch function use to call to do something with state
+
 and you could combine it with useEffect to set validation of form as following code..
 ```javascript
 
